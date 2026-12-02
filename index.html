@@ -2,406 +2,574 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07131D">
+  <meta name="description" content="Dhodo Indonesia - Solusi teknologi digital, website development, aplikasi, hosting, server, cyber security, dan IT support.">
+  <title>Dhodo Indonesia | Digital Technology Solutions</title>
 
-    <meta name="description" content="DHODO INDONESIA - Toko Produk Komputer & Teknologi. Menyediakan laptop baru dan bekas, komputer, printer HP, template website, flashdisk dan aksesori teknologi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <title>DHODO INDONESIA | Toko Produk Komputer & Teknologi</title>
-
-    <link rel="stylesheet" href="style.css">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-    <!-- Font Awesome untuk logo WhatsApp -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<!-- HEADER -->
-<header class="header">
-    <div class="container nav">
+  <div class="background-effects" aria-hidden="true">
+    <div class="stars"></div>
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+    <div class="glow glow-three"></div>
+  </div>
 
-        <a href="#" class="brand">
-            <img
-                src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
-                alt="Logo DHODO INDONESIA"
-            >
+  <!-- HEADER -->
+  <header class="header" id="home">
+    <div class="container nav-wrap">
 
-            <div>
-                <h2>DHODO <span>INDONESIA</span></h2>
-                <small>Toko Produk Komputer & Teknologi</small>
-            </div>
-        </a>
+      <a href="#home" class="brand">
+        <img
+          src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
+          alt="Logo Dhodo Indonesia"
+          class="brand-logo"
+        >
+        <span class="brand-info">
+          <strong>DHODO INDONESIA</strong>
+          <small>PT. Dhodo Web Developer</small>
+        </span>
+      </a>
 
-        <input type="checkbox" id="menu-toggle">
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
 
-        <label for="menu-toggle" class="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-        </label>
-
-        <nav>
-            <a href="#home">Beranda</a>
-            <a href="#produk">Produk</a>
-            <a href="#tentang">Tentang Kami</a>
-            <a href="#kontak" class="nav-button">Hubungi Kami</a>
-        </nav>
-
-    </div>
-</header>
-
-
-<!-- HERO -->
-<section class="hero" id="home">
-
-    <div class="container hero-content">
-
-        <div class="hero-text">
-
-            <span class="eyebrow">WELCOME TO DHODO INDONESIA</span>
-
-            <h1>
-                Solusi Produk Komputer & Teknologi
-                <span>Untuk Anda.</span>
-            </h1>
-
-            <p>
-                Temukan berbagai kebutuhan teknologi mulai dari laptop,
-                komputer, printer, aksesori, hingga template website.
-                Produk pilihan dengan solusi yang tepat untuk kebutuhan
-                pribadi, pendidikan, maupun bisnis.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="https://wa.me/6289665922111?text=Halo%20DHODO%20INDONESIA%2C%20saya%20ingin%20bertanya%20tentang%20produk."
-                   class="btn-primary">
-                    Belanja Sekarang ↗
-                </a>
-
-                <a href="#produk" class="btn-outline">
-                    Jelajahi Produk
-                </a>
-
-            </div>
-
-            <div class="hero-info">
-
-                <div>
-                    <strong>Komputer</strong>
-                    <small>Hardware & Aksesori</small>
-                </div>
-
-                <div>
-                    <strong>Teknologi</strong>
-                    <small>Produk & Digital</small>
-                </div>
-
-            </div>
-
-        </div>
-
-
-        <div class="hero-visual">
-
-            <div class="visual-circle"></div>
-
-            <div class="visual-card">
-
-                <span class="visual-label">TECHNOLOGY STORE</span>
-
-                <div class="computer-icon">💻</div>
-
-                <h2>
-                    Technology<br>
-                    Made Accessible.
-                </h2>
-
-                <p>Everything You Need in One Place.</p>
-
-                <div class="visual-bottom">
-                    <span>DHODO INDONESIA</span>
-                    <span>01 / 2026</span>
-                </div>
-
-            </div>
-
-            <div class="floating-tag">
-                💻 Computer & Laptop
-            </div>
-
-            <div class="floating-tag tag-two">
-                ⚡ Digital Products
-            </div>
-
-        </div>
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home">Beranda</a>
+        <a href="#about">Tentang</a>
+        <a href="#services">Layanan</a>
+        <a href="#why-us">Keunggulan</a>
+        <a href="#contact" class="nav-button">Hubungi Kami ↗</a>
+      </nav>
 
     </div>
+  </header>
 
-</section>
+  <main>
 
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
 
-<!-- FEATURES -->
-<section class="features">
+        <div class="hero-content reveal">
+          <div class="eyebrow">
+            <span class="pulse-dot"></span>
+            DIGITAL TECHNOLOGY SOLUTIONS
+          </div>
 
-    <div class="container feature-grid">
+          <h1>
+            Solusi Digital
+            <span>Untuk Masa Depan.</span>
+          </h1>
 
-        <div>💻 <span>Produk Komputer</span></div>
-        <div>🖥️ <span>Perangkat Teknologi</span></div>
-        <div>🌐 <span>Produk Digital</span></div>
-        <div>🔌 <span>Aksesori Komputer</span></div>
+          <p>
+            Kami membantu bisnis, institusi, dan individu mengembangkan
+            potensi melalui website, aplikasi, infrastruktur teknologi,
+            serta solusi digital yang inovatif.
+          </p>
 
-    </div>
-
-</section>
-
-
-<!-- PRODUCTS -->
-<section class="products section" id="produk">
-
-    <div class="container">
-
-        <div class="section-heading">
-
-            <span class="eyebrow">OUR PRODUCTS</span>
-
-            <h2>Produk & Layanan Kami</h2>
-
-            <p>
-                Beragam pilihan produk teknologi untuk mendukung aktivitas Anda.
-            </p>
-
-        </div>
-
-
-        <div class="product-grid">
-
-            <div class="product-card">
-                <div class="product-icon">💻</div>
-                <span class="product-label">HARDWARE</span>
-                <h3>Laptop & Notebook</h3>
-                <p>
-                    Menyediakan laptop baru maupun bekas dengan berbagai
-                    pilihan spesifikasi dan kebutuhan.
-                </p>
-                <a href="https://wa.me/6289665922111?text=Saya%20tertarik%20dengan%20produk%20Laptop.">
-                    Tanyakan Produk ↗
-                </a>
-            </div>
-
-
-            <div class="product-card">
-                <div class="product-icon">🖥️</div>
-                <span class="product-label">HARDWARE</span>
-                <h3>Komputer & PC</h3>
-                <p>
-                    Perangkat komputer untuk kebutuhan perkantoran,
-                    pendidikan, bisnis, dan penggunaan pribadi.
-                </p>
-                <a href="https://wa.me/6289665922111?text=Saya%20tertarik%20dengan%20produk%20Komputer.">
-                    Tanyakan Produk ↗
-                </a>
-            </div>
-
-
-            <div class="product-card">
-                <div class="product-icon">🖨️</div>
-                <span class="product-label">PRINTER</span>
-                <h3>Printer HP</h3>
-                <p>
-                    Pilihan printer HP bekas untuk mendukung kebutuhan
-                    cetak dokumen dan aktivitas perkantoran.
-                </p>
-                <a href="https://wa.me/6289665922111?text=Saya%20tertarik%20dengan%20Printer%20HP.">
-                    Tanyakan Produk ↗
-                </a>
-            </div>
-
-
-            <div class="product-card">
-                <div class="product-icon">🌐</div>
-                <span class="product-label">DIGITAL PRODUCT</span>
-                <h3>Template Website</h3>
-                <p>
-                    Berbagai template website untuk kebutuhan company
-                    profile, bisnis, personal, dan lainnya.
-                </p>
-                <a href="https://wa.me/6289665922111?text=Saya%20tertarik%20dengan%20Template%20Website.">
-                    Tanyakan Produk ↗
-                </a>
-            </div>
-
-
-            <div class="product-card">
-                <div class="product-icon">💾</div>
-                <span class="product-label">ACCESSORIES</span>
-                <h3>Flashdisk</h3>
-                <p>
-                    Flashdisk baru untuk menyimpan, membawa,
-                    dan memindahkan berbagai data digital.
-                </p>
-                <a href="https://wa.me/6289665922111?text=Saya%20tertarik%20dengan%20Flashdisk.">
-                    Tanyakan Produk ↗
-                </a>
-            </div>
-
-
-            <div class="product-card">
-                <div class="product-icon">🔌</div>
-                <span class="product-label">ACCESSORIES</span>
-                <h3>Charger & Aksesori</h3>
-                <p>
-                    Berbagai perlengkapan komputer dan aksesori
-                    teknologi untuk menunjang produktivitas.
-                </p>
-                <a href="https://wa.me/6289665922111?text=Saya%20tertarik%20dengan%20Aksesori%20Komputer.">
-                    Tanyakan Produk ↗
-                </a>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- ABOUT -->
-<section class="about section" id="tentang">
-
-    <div class="container about-grid">
-
-        <div class="about-image">
-
-            <div class="about-symbol">D.</div>
-
-            <div class="about-caption">
-                <strong>DHODO INDONESIA</strong>
-                <span>Technology & Digital Products</span>
-            </div>
-
-        </div>
-
-
-        <div class="about-text">
-
-            <span class="eyebrow">ABOUT DHODO</span>
-
-            <h2>Mengenal Lebih Dekat DHODO INDONESIA</h2>
-
-            <p>
-                DHODO INDONESIA merupakan brand yang bergerak di bidang
-                penjualan produk komputer dan teknologi, baik perangkat
-                keras (hardware) maupun produk digital.
-            </p>
-
-            <p>
-                Kami menghadirkan beragam pilihan produk untuk memenuhi
-                kebutuhan individu, mahasiswa, pelajar, perkantoran,
-                pelaku usaha, dan masyarakat umum.
-            </p>
-
-            <p>
-                Melalui DHODO INDONESIA, kami ingin menghadirkan akses
-                yang lebih mudah terhadap berbagai kebutuhan komputer
-                dan teknologi.
-            </p>
-
-            <a href="#kontak" class="btn-primary">
-                Hubungi Kami ↗
+          <div class="hero-actions">
+            <a href="#services" class="btn btn-primary">
+              Jelajahi Layanan <span>↗</span>
             </a>
+            <a href="#contact" class="btn btn-outline">
+              Konsultasi Gratis
+            </a>
+          </div>
+
+          <div class="hero-bottom">
+            <div class="hero-line"></div>
+            <span>TECHNOLOGY · INNOVATION · SOLUTION</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+          <div class="orbit orbit-c"></div>
+
+          <div class="tech-card">
+            <div class="tech-logo">
+              <img
+                src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
+                alt="Logo Dhodo Indonesia"
+              >
+            </div>
+            <h2>DHODO</h2>
+            <span>INDONESIA</span>
+            <div class="tech-status">
+              <i></i> DIGITAL TECHNOLOGY
+            </div>
+          </div>
+
+          <div class="tech-float float-web">
+            <span>01</span>
+            <div>
+              <strong>Web Development</strong>
+              <small>Build your digital presence</small>
+            </div>
+          </div>
+
+          <div class="tech-float float-cloud">
+            <span>02</span>
+            <div>
+              <strong>Cloud & Server</strong>
+              <small>Reliable infrastructure</small>
+            </div>
+          </div>
+
+          <div class="tech-float float-security">
+            <span>03</span>
+            <div>
+              <strong>Cyber Security</strong>
+              <small>Protect your system</small>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+
+        <div class="about-visual reveal">
+          <div class="about-aura"></div>
+          <div class="about-ring ring-one"></div>
+          <div class="about-ring ring-two"></div>
+
+          <div class="about-logo-box">
+            <img
+              src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
+              alt="Logo asli Dhodo Indonesia"
+            >
+          </div>
+
+          <div class="about-tag">DIGITAL INNOVATION</div>
+        </div>
+
+        <div class="about-content reveal">
+          <div class="section-label">TENTANG KAMI</div>
+          <h2>
+            Teknologi yang
+            <span>Menggerakkan Kemajuan.</span>
+          </h2>
+
+          <p>
+            Dhodo Indonesia merupakan unit usaha di bawah PT. Dhodo Web
+            Developer yang berfokus pada layanan teknologi informasi,
+            pengembangan perangkat lunak, dan solusi digital.
+          </p>
+
+          <p>
+            Kami hadir untuk membantu kebutuhan teknologi mulai dari
+            pembuatan website, pengembangan aplikasi, pengelolaan server,
+            hingga pemeliharaan dan keamanan sistem digital.
+          </p>
+
+          <p>
+            Dengan pendekatan yang adaptif dan berorientasi pada solusi,
+            kami berupaya menjadi mitra teknologi yang mendukung
+            perkembangan bisnis dan institusi.
+          </p>
+
+          <a href="#services" class="text-link">
+            Lihat layanan kami <span>→</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services-section" id="services">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <div class="section-label">LAYANAN KAMI</div>
+          <h2>Teknologi Tepat, <span>Solusi Terbaik.</span></h2>
+          <p>
+            Beragam layanan teknologi untuk membantu kebutuhan digital
+            bisnis, lembaga pendidikan, organisasi, dan personal.
+          </p>
+        </div>
+
+        <div class="services-grid">
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="4" width="18" height="13" rx="2"></rect>
+                <path d="M8 21h8M12 17v4M8 9l-2 2 2 2M16 9l2 2-2 2"></path>
+              </svg>
+            </div>
+            <span class="service-number">01</span>
+            <h3>Web Development</h3>
+            <p>
+              Pembuatan website perusahaan, landing page, portal berita,
+              website sekolah, sistem informasi, dan website jurnal ilmiah.
+            </p>
+            <div class="service-tags">
+              <span>Company Profile</span>
+              <span>Portal</span>
+              <span>OJS</span>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="6" y="2" width="12" height="20" rx="2"></rect>
+                <path d="M10 5h4M11 18h2"></path>
+              </svg>
+            </div>
+            <span class="service-number">02</span>
+            <h3>Software & Application</h3>
+            <p>
+              Pengembangan aplikasi berbasis web, sistem manajemen,
+              database, dashboard, dan aplikasi sesuai kebutuhan.
+            </p>
+            <div class="service-tags">
+              <span>Web App</span>
+              <span>Database</span>
+              <span>System</span>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="4" width="18" height="6" rx="2"></rect>
+                <rect x="3" y="14" width="18" height="6" rx="2"></rect>
+                <path d="M7 7h.01M7 17h.01M11 7h7M11 17h7"></path>
+              </svg>
+            </div>
+            <span class="service-number">03</span>
+            <h3>Hosting & Server</h3>
+            <p>
+              Layanan domain, hosting, VPS, konfigurasi server,
+              instalasi panel, serta pengelolaan infrastruktur digital.
+            </p>
+            <div class="service-tags">
+              <span>Hosting</span>
+              <span>VPS</span>
+              <span>Server</span>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"></path>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+            </div>
+            <span class="service-number">04</span>
+            <h3>Cyber Security</h3>
+            <p>
+              Pemeriksaan keamanan website, pemeliharaan sistem,
+              backup, pembaruan perangkat lunak, dan penguatan keamanan.
+            </p>
+            <div class="service-tags">
+              <span>Security</span>
+              <span>Backup</span>
+              <span>Maintenance</span>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="3" width="18" height="13" rx="2"></rect>
+                <path d="M7 21h10M12 16v5M8 8h8M8 11h5"></path>
+              </svg>
+            </div>
+            <span class="service-number">05</span>
+            <h3>IT Support & Maintenance</h3>
+            <p>
+              Instalasi Windows dan Linux, instalasi aplikasi,
+              troubleshooting, konfigurasi perangkat, dan perawatan sistem.
+            </p>
+            <div class="service-tags">
+              <span>Windows</span>
+              <span>Linux</span>
+              <span>Support</span>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"></path>
+              </svg>
+            </div>
+            <span class="service-number">06</span>
+            <h3>Digital Solutions</h3>
+            <p>
+              Konsultasi teknologi, integrasi sistem, transformasi digital,
+              dan pengembangan solusi sesuai kebutuhan organisasi.
+            </p>
+            <div class="service-tags">
+              <span>Consulting</span>
+              <span>Integration</span>
+              <span>Digital</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY US -->
+    <section class="section why-section" id="why-us">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <div class="section-label">MENGAPA DHODO?</div>
+          <h2>Mitra Teknologi <span>untuk Berkembang.</span></h2>
+          <p>
+            Kami mengutamakan kebutuhan pengguna, kualitas solusi,
+            dan keberlanjutan layanan.
+          </p>
+        </div>
+
+        <div class="why-grid">
+
+          <div class="why-card reveal">
+            <div class="why-number">01</div>
+            <h3>Berorientasi Solusi</h3>
+            <p>Setiap layanan dirancang berdasarkan kebutuhan dan tujuan pengguna.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <div class="why-number">02</div>
+            <h3>Adaptif & Inovatif</h3>
+            <p>Mengikuti perkembangan teknologi dan kebutuhan era digital.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <div class="why-number">03</div>
+            <h3>Dukungan Berkelanjutan</h3>
+            <p>Mendukung pemeliharaan dan pengembangan sistem setelah implementasi.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <div class="why-number">04</div>
+            <h3>Terintegrasi</h3>
+            <p>Menghubungkan website, aplikasi, server, dan layanan teknologi.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+
+        <div class="contact-box reveal">
+          <div class="contact-content">
+            <div class="section-label">LET'S TALK TECHNOLOGY</div>
+            <h2>
+              Punya Ide Digital?
+              <span>Mari Wujudkan Bersama.</span>
+            </h2>
+            <p>
+              Ceritakan kebutuhan teknologi Anda. Kami siap membantu
+              mendiskusikan solusi yang sesuai dengan kebutuhan.
+            </p>
+
+            <a
+              href="https://wa.me/6289665922111"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-primary"
+            >
+              Konsultasi via WhatsApp <span>↗</span>
+            </a>
+          </div>
+
+          <div class="contact-visual">
+            <div class="contact-orbit"></div>
+            <div class="contact-logo">
+              <img
+                src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
+                alt="Logo Dhodo Indonesia"
+              >
+            </div>
+            <div class="contact-caption">
+              DIGITAL TECHNOLOGY SOLUTIONS
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-info-grid">
+
+          <a href="mailto:info@dhodo.id" class="contact-info">
+            <span class="contact-info-icon">@</span>
+            <span>
+              <small>EMAIL</small>
+              <strong>info@dhodo.id</strong>
+            </span>
+          </a>
+
+          <a href="https://wa.me/6289665922111" target="_blank" rel="noopener" class="contact-info">
+            <span class="contact-info-icon">↗</span>
+            <span>
+              <small>WHATSAPP</small>
+              <strong>089665922111</strong>
+            </span>
+          </a>
+
+          <a href="https://dhodo.id" class="contact-info">
+            <span class="contact-info-icon">◎</span>
+            <span>
+              <small>WEBSITE</small>
+              <strong>www.dhodo.id</strong>
+            </span>
+          </a>
 
         </div>
 
-    </div>
+      </div>
+    </section>
 
-</section>
+  </main>
 
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-main">
 
-<!-- CTA -->
-<section class="cta" id="kontak">
-
-    <div class="container cta-content">
-
-        <span>NEED COMPUTER & TECHNOLOGY PRODUCTS?</span>
-
-        <h2>
-            Temukan Kebutuhan Teknologi Anda Bersama Kami.
-        </h2>
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <img
+            src="https://res.cloudinary.com/dg6pkp301/image/upload/v1792884790/IMG_20261025_063248_012_uyglm1.jpg"
+            alt="Logo Dhodo Indonesia"
+            class="brand-logo"
+          >
+          <span class="brand-info">
+            <strong>DHODO INDONESIA</strong>
+            <small>PT. Dhodo Web Developer</small>
+          </span>
+        </a>
 
         <p>
-            Konsultasikan kebutuhan produk komputer dan teknologi Anda sekarang.
+          Solusi teknologi digital untuk bisnis, institusi,
+          organisasi, dan kebutuhan personal.
         </p>
+      </div>
 
-        <a href="https://wa.me/6289665922111?text=Halo%20DHODO%20INDONESIA%2C%20saya%20ingin%20konsultasi%20produk."
-           class="btn-white">
-            Hubungi via WhatsApp ↗
-        </a>
+      <div class="footer-links">
+        <h4>Navigasi</h4>
+        <a href="#home">Beranda</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#services">Layanan</a>
+        <a href="#why-us">Keunggulan</a>
+      </div>
 
-    </div>
+      <div class="footer-links">
+        <h4>Layanan</h4>
+        <a href="#services">Web Development</a>
+        <a href="#services">Software & Application</a>
+        <a href="#services">Hosting & Server</a>
+        <a href="#services">Cyber Security</a>
+      </div>
 
-</section>
-
-
-<!-- FOOTER -->
-<footer class="footer">
-
-    <div class="container footer-content">
-
-        <div>
-            <h2>DHODO <span>INDONESIA</span></h2>
-            <p>Toko Produk Komputer & Teknologi.</p>
-        </div>
-
-        <div class="footer-contact">
-
-            <a href="mailto:info@dhodo.id">
-                ✉ info@dhodo.id
-            </a>
-
-            <a href="https://wa.me/6289665922111">
-                ☏ 089665922111
-            </a>
-
-        </div>
+      <div class="footer-links">
+        <h4>Hubungi Kami</h4>
+        <a href="mailto:info@dhodo.id">info@dhodo.id</a>
+        <a href="https://wa.me/6289665922111">089665922111</a>
+        <a href="https://www.dhodo.co.id" target="_blank" rel="noopener">PT. Dhodo Web Developer</a>
+      </div>
 
     </div>
 
-    <div class="copyright">
-
-        © 2026 DHODO INDONESIA. All Rights Reserved.
-
-        <br>
-
-        <a href="https://dhodo.co.id">
-            PT. Dhodo Web Developer
-        </a>
-
+    <div class="container footer-bottom">
+      <p>
+        © <span id="year"></span> Dhodo Indonesia.
+        A unit of PT. Dhodo Web Developer.
+      </p>
+      <a href="#home">Kembali ke atas ↑</a>
     </div>
+  </footer>
 
-</footer>
-
-
-<!-- WHATSAPP RADAR BUTTON -->
-<a href="https://wa.me/6289665922111"
-   class="whatsapp-radar"
-   target="_blank"
-   rel="noopener noreferrer"
-   aria-label="Hubungi DHODO INDONESIA melalui WhatsApp">
-
+  <!-- WHATSAPP FLOAT -->
+  <a
+    href="https://wa.me/6289665922111"
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener"
+    aria-label="Hubungi Dhodo Indonesia melalui WhatsApp"
+  >
     <span class="radar radar-one"></span>
     <span class="radar radar-two"></span>
+    <span class="radar radar-three"></span>
 
-    <span class="whatsapp-icon">
-        <i class="fa-brands fa-whatsapp"></i>
+    <span class="wa-button">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M16 3.2A12.5 12.5 0 0 0 5.2 22.1L3.5 28.5l6.6-1.7A12.5 12.5 0 1 0 16 3.2Z"></path>
+        <path d="M12.2 10.1c-.3-.7-.7-.7-1-.7h-.8c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.8c.2.3 2.5 4 6.1 5.4 3 .1 3.7 1.1 4.4 1 .7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.4-.3-.8-.5-.4-.2-2.2-1.1-2.6-1.2-.4-.1-.6-.2-.9.2-.3.4-1 1.2-1.2 1.5-.2.3-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8.2-.2.4-.4.6-.7.2-.2.3-.4.4-.7.1-.3 0-.5 0-.7-.1-.2-.8-2-1.1-2.7Z"></path>
+      </svg>
     </span>
+  </a>
 
-</a>
+  <!-- JAVASCRIPT -->
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navMenu = document.getElementById("navMenu");
 
+    menuToggle.addEventListener("click", () => {
+      const opened = navMenu.classList.toggle("active");
+      menuToggle.classList.toggle("active");
+      menuToggle.setAttribute("aria-expanded", opened);
+    });
+
+    document.querySelectorAll(".nav-menu a").forEach(link => {
+      link.addEventListener("click", () => {
+        navMenu.classList.remove("active");
+        menuToggle.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+    const revealElements = document.querySelectorAll(".reveal");
+
+    if ("IntersectionObserver" in window) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      revealElements.forEach(element => revealObserver.observe(element));
+    } else {
+      revealElements.forEach(element => element.classList.add("visible"));
+    }
+
+    window.addEventListener("scroll", () => {
+      document.querySelector(".header").classList.toggle(
+        "scrolled",
+        window.scrollY > 30
+      );
+    });
+  </script>
 
 </body>
 </html>
